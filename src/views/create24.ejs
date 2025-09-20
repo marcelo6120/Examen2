@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crear habitacion</title>
+      <link rel="stylesheet" href="stilo.css">
+</head>
+<body>
+  <h1>Crear nueva habitacion</h1>
+  <!--Crear las habitaciones-->
+  <form action="/habitacion24/create" method="POST">
+  <label for="Nodehabitacion">ID de la habitacion:</label>
+  <input type="text" name="Nodehabitacion" id="Nodehabitacion" required><br>
+  <label for="Residentedehabitacion">Residente de la habitacion:</label>
+  <input type="text" name="Residentedehabitacion" id="Residentedehabitacion" required>
+  <button type="submit">Guardar</button>
+  </form>
+
+  <a href="/habitacion24">Volver a la lista</a>
+
+
+</body>
+</html>
